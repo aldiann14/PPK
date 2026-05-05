@@ -1,0 +1,44 @@
+body {
+  background-color: #ff00ff;
+  font-family: Comic Sans MS, cursive;
+  text-align: center;
+  color: yellow;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+h1 {
+  font-size: 40px;
+  background-color: lime;
+  color: red;
+  padding: 10px;
+  border: 5px dashed blue;
+}
+
+#monyet {
+  width: 320px;
+  border: 10px solid black;
+  margin: 20px;
+}
+
+p {
+  font-size: 20px;
+  background: black;
+  color: white;
+  padding: 15px;
+}
+
+button {
+  background-color: red;
+  color: white;
+  font-size: 18px;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: black;
+}
